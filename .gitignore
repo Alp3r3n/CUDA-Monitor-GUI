@@ -1,0 +1,34 @@
+# Build directories
+build/
+*.build/
+
+# Executables
+cuda_monitor_gui
+cuda_monitor
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Qt
+*.autosave
+*.moc/
+*.obj/
+*.o/
+*.pro.user
+*.qmlc
+*.qmlproject.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
